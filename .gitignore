@@ -1,0 +1,8 @@
+# 大体积安装包不进入 Git；只保留说明和校验信息。
+*.deb
+*.AppImage
+*.rpm
+*.tar.gz
+*.tar.xz
+*.zip
+*.7z
